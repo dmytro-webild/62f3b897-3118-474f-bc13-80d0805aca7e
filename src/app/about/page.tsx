@@ -55,7 +55,7 @@ export default function LandingPage() {
       description="Based in Durga Nagar, Tajganj, we specialize in helping local businesses grow through proven digital strategies."
       subdescription="With a 4.9 rating and 36+ verified reviews, we bring experience and results to your doorstep."
       icon={Award}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BYgiqRjjhk1YsJwsQaaaNWAuFg/professional-digital-marketing-office-at-1774671595176-e3febad8.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BYgiqRjjhk1YsJwsQaaaNWAuFg/professional-digital-marketing-office-at-1774671595176-e3febad8.png?_wi=4"
       mediaAnimation="slide-up"
     />
   </div>
@@ -72,7 +72,7 @@ export default function LandingPage() {
           id: "lead1",
           name: "Vikram Singh",
           role: "Founder",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BYgiqRjjhk1YsJwsQaaaNWAuFg/satisfied-client-professional-portrait-o-1774671596486-60813d99.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BYgiqRjjhk1YsJwsQaaaNWAuFg/satisfied-client-professional-portrait-o-1774671596486-60813d99.png?_wi=2",
         },
       ]}
     />
@@ -80,7 +80,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BYgiqRjjhk1YsJwsQaaaNWAuFg/professional-digital-marketing-office-at-1774671595176-e3febad8.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BYgiqRjjhk1YsJwsQaaaNWAuFg/professional-digital-marketing-office-at-1774671595176-e3febad8.png?_wi=5"
       columns={[
         {
           title: "Company",

@@ -52,7 +52,7 @@ export default function ContactPage() {
             title="Terms & Privacy"
             sections={[
               {
-                heading: "Our Promise",                content: "We value your privacy and data security."
+                heading: "Our Promise",                content: [{ type: "paragraph", text: "We value your privacy and data security." }]
               }
             ]}
           />

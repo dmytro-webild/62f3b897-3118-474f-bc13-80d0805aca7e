@@ -26,21 +26,13 @@ export default function LandingPage() {
       <NavbarStyleApple
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Services",
-          id: "/services",
-        },
+          name: "Services",          id: "/services"},
         {
-          name: "About",
-          id: "/about",
-        },
+          name: "About",          id: "/about"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       brandName="Digital Thikana"
     />
@@ -50,8 +42,7 @@ export default function LandingPage() {
       <ContactCenter
       useInvertedBackground={false}
       background={{
-        variant: "gradient-bars",
-      }}
+        variant: "gradient-bars"}}
       tag="Get in Touch"
       title="Contact Us"
       description="Visit us at Durga Nagar, Tajganj, Agra or call us at 09927615468. Open 24 Hours."
@@ -64,44 +55,29 @@ export default function LandingPage() {
       title="Terms & Privacy"
       sections={[
         {
-          heading: "Our Promise",
-          content: {
-            type: "paragraph",
-            text: "We value your privacy and data security.",
-          },
-        },
+          heading: "Our Promise",          content: "We value your privacy and data security."},
       ]}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BYgiqRjjhk1YsJwsQaaaNWAuFg/professional-digital-marketing-office-at-1774671595176-e3febad8.png?_wi=6"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BYgiqRjjhk1YsJwsQaaaNWAuFg/professional-digital-marketing-office-at-1774671595176-e3febad8.png"
       columns={[
         {
-          title: "Company",
-          items: [
+          title: "Company",          items: [
             {
-              label: "About Us",
-              href: "/about",
-            },
+              label: "About Us",              href: "/about"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
         {
-          title: "Services",
-          items: [
+          title: "Services",          items: [
             {
-              label: "SEO",
-              href: "/services",
-            },
+              label: "SEO",              href: "/services"},
             {
-              label: "Web Dev",
-              href: "/services",
-            },
+              label: "Web Dev",              href: "/services"},
           ],
         },
       ]}
